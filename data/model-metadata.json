@@ -9,7 +9,10 @@
   "development_status": "en desarrollo y validación",
   "credits": {
     "development": "Alberto Jorge Galindo-Barboza",
-    "initial_idea": "Eduardo Antonio Barrera Mora"
+    "initial_idea": "Eduardo Antonio Barrera Mora",
+    "conceptual_model_original": "Eduardo Antonio Barrera Mora",
+    "model_evolution": "Alberto Jorge Galindo-Barboza",
+    "software_development": "Alberto Jorge Galindo-Barboza"
   },
   "scope": [
     "flujo productivo",

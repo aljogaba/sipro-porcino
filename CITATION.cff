@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Si utiliza SIPRO-Porcino, cite este software como se indica."
+message: "Si utiliza SIPRO-Porcino, cite este software como se indica; consulte docs/citation-and-license.md para la atribución diferenciada de contribuciones."
 title: "SIPRO-Porcino: Simulador Integral de Producción Porcina"
 version: "1.2.4-dev"
 authors:

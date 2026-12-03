@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Créditos y licencia PA-04
+- Créditos diferenciados y uso gratuito con cita incorporados a interfaz, reportes, metadatos, licencia y documentación; derechos de terceros preservados. Sin cambios de fórmulas ni versión funcional.
+
 ## 2026-12-03 — Adecuación documental PA-04
 - Expediente de trazabilidad incorporado y enlazado. Se documentan antecedentes, contribuciones, límites y ruta de registro. Créditos y licencia conservados hasta decisión específica; sin cambio funcional ni pruebas nuevas.
 

@@ -1,17 +1,23 @@
-SIPRO-Porcino — Licencia de uso restringido / Todos los derechos reservados
+SIPRO-Porcino — Uso gratuito de la aplicación / Código propietario
 
 Copyright (c) 2026 Alberto Jorge Galindo-Barboza.
-Todos los derechos reservados.
+Todos los derechos reservados sobre sus aportaciones originales legítimas, excepto los permisos expresamente concedidos aquí y los previstos por la ley aplicable.
 
-Este software, su diseño, estructura, lógica, documentación, interfaz, modelo técnico y materiales asociados son propiedad intelectual de Alberto Jorge Galindo-Barboza, salvo que se indique expresamente lo contrario.
+1. Permiso de uso de la aplicación
+Se autoriza el acceso y uso gratuito de la aplicación pública mediante su interfaz para fines científicos, académicos, docentes, técnicos y profesionales, así como el uso, conservación y comunicación de resultados obtenidos con datos legítimamente utilizados, con reconocimiento y cita de la herramienta en informes, publicaciones y materiales técnicos. Este permiso se limita a los derechos que el titular puede legítimamente conceder; no amplía autorizaciones de terceros ni permite revender, sublicenciar, comercializar el software como producto o alojar copias como servicio sin autorización escrita.
 
-No se concede permiso para copiar, redistribuir, vender, sublicenciar, modificar, publicar, empaquetar, integrar en productos comerciales, ni crear obras derivadas de este software sin autorización previa y por escrito del autor.
+2. Reconocimiento y cita
+Modelo conceptual original: Eduardo Antonio Barrera Mora.
+Ampliación, corrección y evolución del modelo técnico-económico: Alberto Jorge Galindo-Barboza.
+Desarrollo e implementación del software: Alberto Jorge Galindo-Barboza.
+Cita sugerida: Galindo-Barboza, A. J. & Barrera-Mora, E. A. (2026). SIPRO-Porcino: Simulador Integral de Producción Porcina (v1.2.4-dev). Laboratorio de Sistemas Porcícolas. https://aljogaba.github.io/sipro-porcino/
+Citar la versión utilizada conforme a CITATION.cff y conservar los créditos en los informes. La cita científica conjunta no constituye por sí sola declaración de cotitularidad del código.
 
-El acceso al repositorio o a una versión demostrativa no implica cesión de derechos, licencia abierta, permiso de explotación comercial ni autorización para reproducir el modelo.
+3. Derechos reservados sobre el código
+El permiso de uso no constituye licencia de código abierto, cesión ni autorización general para copiar, modificar, redistribuir, sublicenciar, comercializar, publicar copias independientes o integrar el código, diseño, interfaz o documentación originales en otros productos. Tales usos requieren autorización del titular correspondiente, salvo permisos legales aplicables. Se permite la descarga técnica incidental necesaria para ejecutar la aplicación en el navegador y se respetan las condiciones de alojamiento.
 
-La cita académica o técnica del software debe reconocer explícitamente al autor y al nombre del proyecto:
+4. Modelo y materiales de terceros
+El modelo conceptual original de Eduardo Antonio Barrera Mora y las aportaciones de terceros conservan sus respectivos derechos y permisos. No se reivindica exclusividad sobre métodos generales, fórmulas, datos de usuarios, hojas fuente ajenas ni componentes de terceros. La autorización declarada de adaptación no se interpreta como cesión ni como autorización ilimitada de publicación, redistribución o registro. Este aviso no modifica derechos ajenos ni sustituye los permisos correspondientes.
 
-Galindo-Barboza, A. J. & Barrera-Mora, E. A. (2026). SIPRO-Porcino: Simulador Integral de Producción Porcina (v1.2.4-dev). Laboratorio de Sistemas Porcícolas.
-
-Contacto / perfil profesional:
-https://aljogaba.github.io/
+5. Alcance y responsabilidad
+Herramienta en desarrollo y validación, sin garantía de adecuación a un propósito particular ni ausencia de errores, dentro de los límites legales aplicables. El usuario es responsable de la legitimidad de sus datos, supuestos e interpretación.

@@ -8,8 +8,9 @@ Forma parte del **Laboratorio de Sistemas Porcícolas**.
 
 ## Créditos
 
-- **Desarrollado por:** Alberto Jorge Galindo-Barboza — https://aljogaba.github.io/
-- **Idea inicial:** Eduardo Antonio Barrera Mora.
+- **Modelo conceptual original:** Eduardo Antonio Barrera Mora.
+- **Ampliación, corrección y evolución del modelo técnico-económico:** Alberto Jorge Galindo-Barboza.
+- **Desarrollo e implementación del software:** Alberto Jorge Galindo-Barboza — https://aljogaba.github.io/
 
 ## Versión y estado
 
@@ -61,6 +62,6 @@ Consulte también `CITATION.cff` y `docs/citation-and-license.md`.
 
 ## Derechos
 
-© 2026 Alberto Jorge Galindo-Barboza. Todos los derechos reservados.
+© 2026 Alberto Jorge Galindo-Barboza. Derechos reservados sobre sus aportaciones originales.
 
-El uso, distribución, modificación, reproducción o explotación de este software requiere autorización expresa del autor. Consulte `LICENSE`.
+La aplicación pública es de uso gratuito con cita. El código original es propietario; no se concede licencia abierta ni permiso general de redistribución, modificación o explotación del software. Se respetan los derechos de Eduardo sobre el antecedente conceptual y los de terceros. Consultar [LICENSE](LICENSE) y [créditos](docs/citation-and-license.md).

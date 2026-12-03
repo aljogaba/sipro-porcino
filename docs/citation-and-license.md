@@ -1,50 +1,19 @@
-# Cita, crédito y licencia
-
-## Nombre del software
-
-**SIPRO-Porcino: Simulador Integral de Producción Porcina**
+# Cita, crédito y licencia — SIPRO-Porcino
+**Versión:** v1.2.4-dev. Desarrollo y validación.
 
 ## Créditos
+- **Modelo conceptual original:** Eduardo Antonio Barrera Mora.
+- **Ampliación, corrección y evolución del modelo técnico-económico:** Alberto Jorge Galindo-Barboza.
+- **Desarrollo e implementación del software:** Alberto Jorge Galindo-Barboza — https://aljogaba.github.io/
 
-**Desarrollo:** Alberto Jorge Galindo-Barboza  
-Perfil profesional: https://aljogaba.github.io/
+## Cita científica
+Galindo-Barboza, A. J. & Barrera-Mora, E. A. (2026). SIPRO-Porcino: Simulador Integral de Producción Porcina (v1.2.4-dev). Laboratorio de Sistemas Porcícolas.
+[CITATION.cff](../CITATION.cff). La cita reconoce ambas contribuciones, no declara por sí sola cotitularidad del software.
 
-**Idea inicial:** Eduardo Antonio Barrera Mora
+## Uso y derechos
+Uso gratuito de la aplicación con cita; código propietario. Se respetan las aportaciones de Eduardo Antonio Barrera Mora y los derechos de terceros. Los métodos generales, datos de usuarios, modelo fuente y materiales ajenos conservan sus condiciones. La autorización de uso se limita a derechos legítimos; reproducción, modificación, redistribución o explotación del código requieren permisos correspondientes salvo excepciones legales. No constituye licencia abierta ni cesión. Ver [LICENSE](../LICENSE).
 
-La interfaz pública distingue estos créditos y la cita sugerida del software incluye a ambos autores.
-
-## Versión documentada
-
-`v1.2.4-dev` — versión en desarrollo y validación. No corresponde todavía a una liberación estable.
-
-## Aplicación y repositorio
-
-- Aplicación: https://aljogaba.github.io/sipro-porcino/
-- Repositorio: https://github.com/aljogaba/sipro-porcino
-
-## Cita sugerida
-
-Galindo-Barboza, A. J. & Barrera-Mora, E. A. (2026). *SIPRO-Porcino: Simulador Integral de Producción Porcina* (v1.2.4-dev). Laboratorio de Sistemas Porcícolas.
-
-La misma información se mantiene en `CITATION.cff`.
-
-## Derechos reservados
-
-© 2026 Alberto Jorge Galindo-Barboza. Todos los derechos reservados.
-
-El software, modelo, interfaz, documentación, estructura de cálculo y materiales asociados no se publican bajo una licencia abierta. Su uso, reproducción, modificación, redistribución o explotación comercial requiere autorización previa y por escrito del titular de los derechos.
-
-La política jurídica aplicable se encuentra en `LICENSE`. Este documento no sustituye ni modifica ese archivo.
-
-## Crédito visible
-
-Cuando se muestre una salida, reporte, demostración o captura del simulador, debe conservarse el crédito de desarrollo visible en la aplicación:
-
-> Desarrollado por Alberto Jorge Galindo-Barboza · Laboratorio de Sistemas Porcícolas · SIPRO-Porcino
-
-Cuando corresponda presentar la atribución conceptual completa, debe conservarse además:
-
-> Idea inicial: Eduardo Antonio Barrera Mora
-
-## Trazabilidad de aportaciones
-Consultar [expediente de trazabilidad](trazabilidad-registro.md) para antecedentes, distinción de aportaciones y requisitos de preparación. Los créditos y LICENSE vigentes se conservan hasta resolver expresamente la precisión de atribución y alcance de permisos; el expediente no concede derechos adicionales.
+## Aplicación y reportes
+Mantener los tres créditos diferenciados y la cita conjunta en la interfaz pública y reportes HTML, con versión utilizada. Aplicación: https://aljogaba.github.io/sipro-porcino/. Repositorio: https://github.com/aljogaba/sipro-porcino.
+## Trazabilidad
+Ver [expediente](trazabilidad-registro.md). Créditos y licencia aprobados el 2026-12-03; verificar el alcance de permisos de terceros antes de registro o depósito de una versión derivada.
