@@ -33,3 +33,5 @@ Reutilizar sólo aportaciones propias con derechos suficientes, documentando ori
 2026-12-03: créditos y licencia aprobados incorporados a interfaz, reportes, metadatos y documentos; sin cambio de lógica de cálculo, versión funcional ni nueva validación de modelo.
 
 2026-12-03: revisión de avisos de uso público en la interfaz y reportes existentes; textos alineados con LICENSE, sin modificar algoritmos. Comprobación de despliegue y recorrido en navegador pendiente.
+
+2026-12-03: licencia integrada en la aplicación (componente común tool-shell, fuente única LICENSE; enlace desde reporte a la aplicación). Se conservan composición visual, créditos, condiciones y versión. No se restringe el repositorio público. Verificar carga, diálogo, teclado, móvil, impresión, enlace desde reporte y despliegue en navegador.
