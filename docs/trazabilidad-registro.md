@@ -31,3 +31,5 @@ Reutilizar sólo aportaciones propias con derechos suficientes, documentando ori
 2026-12-03: expediente creado, guía/modelo/validación revisados en alcance documental, sin modificación de créditos públicos, licencia, versión o código. No existe trámite, DOI o versión estable acreditados; el DOI identifica una versión y no sustituye registro jurídico.
 
 2026-12-03: créditos y licencia aprobados incorporados a interfaz, reportes, metadatos y documentos; sin cambio de lógica de cálculo, versión funcional ni nueva validación de modelo.
+
+2026-12-03: revisión de avisos de uso público en la interfaz y reportes existentes; textos alineados con LICENSE, sin modificar algoritmos. Comprobación de despliegue y recorrido en navegador pendiente.

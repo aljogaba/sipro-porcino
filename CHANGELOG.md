@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Coherencia de avisos públicos PA-04
+- Aviso visible de licencia y, cuando corresponde, reporte HTML alineados con LICENSE y cita. Sin cambios de cálculos ni versión funcional.
+
 ## 2026-12-03 — Créditos y licencia PA-04
 - Créditos diferenciados y uso gratuito con cita incorporados a interfaz, reportes, metadatos, licencia y documentación; derechos de terceros preservados. Sin cambios de fórmulas ni versión funcional.
 
