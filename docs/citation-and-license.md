@@ -45,3 +45,6 @@ Cuando se muestre una salida, reporte, demostración o captura del simulador, de
 Cuando corresponda presentar la atribución conceptual completa, debe conservarse además:
 
 > Idea inicial: Eduardo Antonio Barrera Mora
+
+## Trazabilidad de aportaciones
+Consultar [expediente de trazabilidad](trazabilidad-registro.md) para antecedentes, distinción de aportaciones y requisitos de preparación. Los créditos y LICENSE vigentes se conservan hasta resolver expresamente la precisión de atribución y alcance de permisos; el expediente no concede derechos adicionales.

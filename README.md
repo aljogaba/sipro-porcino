@@ -51,6 +51,7 @@ La versión actual representa una **granja de ciclo completo** mediante un model
 - Descripción del modelo: [docs/model-description.md](docs/model-description.md)
 - Supuestos: [docs/assumptions.md](docs/assumptions.md)
 - Guía de usuario: [docs/user-guide.md](docs/user-guide.md)
+- Expediente de trazabilidad y preparación para registro: [docs/trazabilidad-registro.md](docs/trazabilidad-registro.md)
 
 ## Cita sugerida
 

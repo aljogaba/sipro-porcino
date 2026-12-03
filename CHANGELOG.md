@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Adecuación documental PA-04
+- Expediente de trazabilidad incorporado y enlazado. Se documentan antecedentes, contribuciones, límites y ruta de registro. Créditos y licencia conservados hasta decisión específica; sin cambio funcional ni pruebas nuevas.
+
 Todos los cambios importantes de SIPRO-Porcino serán documentados en este archivo.
 
 ## [1.2.4-dev] - En desarrollo
